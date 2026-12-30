@@ -105,9 +105,9 @@ Additional courses and certifications will be added as they are completed.
 
 ## Practical Work
 
-- [Lab 01 - PC Assembly Manual](./Labs/Lab-01/README)
-- [Lab 02 - Disassemble a Computer](./Labs/Lab-02/README)
-- [Lab 03 - Mobile Device Information](./Labs/Lab-03/README)
+- [Lab 01 - PC Assembly Manual](./Labs/Lab1/README)
+- [Lab 02 - Disassemble a Computer](./Labs/Lab2/README)
+- [Lab 03 - Mobile Device Information](./Labs/Lab3/README)
 
 **This portfolio is a continuous work in progress.**
 
