@@ -36,9 +36,9 @@ Skills and knowledge developed.
 ## Completed Laboratories
 
 ### Cisco Computer Hardware Basics
-1. [Lab 1 - PC Assembly Manual] (./Labs/Lab1/README.md)
+1. [Lab 1 - PC Assembly Manual](./Lab1/README)
 2. [Lab 02 - Disassemble a Computer](./Lab2/README)
-3. [Lab 03 - Mobile Device Information](./Lab3/README.md)
+3. [Lab 03 - Mobile Device Information](./Lab3/README)
 
 ---
 
