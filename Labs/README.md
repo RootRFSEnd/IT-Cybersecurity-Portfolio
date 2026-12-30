@@ -33,6 +33,13 @@ Problems encountered and how they were solved.
 ### Conclusion
 Skills and knowledge developed.
 
+## Completed Laboratories
+
+### Cisco Computer Hardware Basics
+1. [Lab 01 - PC Assembly Manual](./Lab1/README.md)
+2. [Lab 02 - Disassemble a Computer](./Lab2/README.md)
+3. [Lab 03 - Mobile Device Information](./Lab3/README.md)
+
 ---
 
 All exercises will be performed in authorized learning environments or systems I own.
