@@ -92,7 +92,22 @@ Skills I have experience with or am currently developing:
 Additional courses and certifications will be added as they are completed.
 
 ---
+---
 
+## Portfolio Sections
+
+- [Learning Journal](./Learning-Journal/README.md)
+- [Course Notes](./Course-Notes/README.md)
+- [Practical Labs](./Labs/README.md)
+- [Projects](./Projects/README.md)
+- [Courses & Certifications](./Certifications/README.md)
+- [Learning Resources](./Resources/README.md)
+
+## Practical Work
+
+- [Lab 01 - PC Assembly Manual](./Labs/Lab-01/README)
+- [Lab 02 - Disassemble a Computer](./Labs/Lab-02/README)
+- [Lab 03 - Mobile Device Information](./Labs/Lab-03/README)
 
 **This portfolio is a continuous work in progress.**
 
