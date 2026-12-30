@@ -93,10 +93,6 @@ Additional courses and certifications will be added as they are completed.
 
 ---
 
-## Connect With Me
-
-- LinkedIn: www.linkedin.com/in/ricardo-filipe-ribeiro-soares
----
 
 **This portfolio is a continuous work in progress.**
 
