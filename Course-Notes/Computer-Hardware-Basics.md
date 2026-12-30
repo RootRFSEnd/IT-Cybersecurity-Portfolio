@@ -244,6 +244,14 @@ Cisco Networking Academy:
 
 ---
 
+## Related Practical Labs
+
+The following practical laboratories complement the topics covered in this course:
+
+1. [PC Assembly Manual](../Labs/Lab1/README)
+2. [Disassemble a Computer](../Labs/Lab2/README)
+3. [Mobile Device Information](../Labs/Lab3/README)
+
 **Document purpose:** Personal technical study notes.
 
 This document will be updated as I develop my knowledge and practical experience in IT Support and Cybersecurity.
